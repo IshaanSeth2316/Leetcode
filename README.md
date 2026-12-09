@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/IshaanSeth2316/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/IshaanSeth2316/Leetcode/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/IshaanSeth2316/Leetcode/tree/master/0678-valid-parenthesis-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/IshaanSeth2316/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Stack
 |  |
 | ------- |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/IshaanSeth2316/Leetcode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/IshaanSeth2316/Leetcode/tree/master/0125-valid-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/IshaanSeth2316/Leetcode/tree/master/0678-valid-parenthesis-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/IshaanSeth2316/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Math
 |  |
 | ------- |
@@ -195,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/IshaanSeth2316/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/IshaanSeth2316/Leetcode/tree/master/0860-lemonade-change) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/IshaanSeth2316/Leetcode/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/IshaanSeth2316/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/IshaanSeth2316/Leetcode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Sliding Window
 |  |
