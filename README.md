@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/IshaanSeth2316/Leetcode/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/IshaanSeth2316/Leetcode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0206-reverse-linked-list](https://github.com/IshaanSeth2316/Leetcode/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/IshaanSeth2316/Leetcode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/IshaanSeth2316/Leetcode/tree/master/0509-fibonacci-number) |
 ## Array
 |  |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/IshaanSeth2316/Leetcode/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/IshaanSeth2316/Leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/IshaanSeth2316/Leetcode/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/IshaanSeth2316/Leetcode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/IshaanSeth2316/Leetcode/tree/master/0509-fibonacci-number) |
 | [0670-maximum-swap](https://github.com/IshaanSeth2316/Leetcode/tree/master/0670-maximum-swap) |
 | [3870-count-commas-in-range](https://github.com/IshaanSeth2316/Leetcode/tree/master/3870-count-commas-in-range) |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/IshaanSeth2316/Leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/IshaanSeth2316/Leetcode/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/IshaanSeth2316/Leetcode/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/IshaanSeth2316/Leetcode/tree/master/0231-power-of-two) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/IshaanSeth2316/Leetcode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Quicksort
 |  |
